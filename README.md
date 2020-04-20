@@ -1,6 +1,6 @@
 ## Clone
 ```bash
-git clone
+git clone https://github.internet2.edu/internet2/exabgp-full-table.git
 ```
 
 ## Build 
