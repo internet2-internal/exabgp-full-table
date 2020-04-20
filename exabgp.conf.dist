@@ -1,0 +1,21 @@
+process announce-routes {
+		run python api-full-rrc14.run;
+		encoder text;
+	}
+
+
+neighbor {neighbor IP} {
+	router-id {local host IP};
+	local-address 172.17.0.2; #Docker container IP
+	local-as {local AS};
+	peer-as {remote AS};
+	hold-time 90;
+	family {
+		ipv4 unicast;
+		ipv6 unicast;
+	}
+
+	api {
+		processes [announce-routes];
+	}
+}
