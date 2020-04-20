@@ -21,7 +21,7 @@ tar zxvpf api-full-rrc14.run.tgz
 docker run -d --name exabgp --rm -v $(pwd)/exabgp.conf:/etc/exabgp/exabgp.conf -v $(pwd)/api-full-rrc14.run:/api-full-rrc14.run exabgp-full-table /etc/exabgp/exabgp.conf
 ```
 
-## Generate data
+## Generate data (already done with the included api-full-rrc14.run.tgz)
 Data was downloaded from RIPE RIS rrc14 (Palo Alto, CA)
 [http://data.ris.ripe.net/rrc14/]
 
