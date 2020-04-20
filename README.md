@@ -27,5 +27,5 @@ Data was downloaded from RIPE RIS rrc14 (Palo Alto, CA)
 
 mrtparse [https://github.com/t2mune/mrtparse] to convert to ExaBGP API format
 ```bash
-./mrt2exabgp.py -P latest-bview.gz < api-full-rrc14.run
+./mrt2exabgp.py -P latest-bview.gz > api-full-rrc14.run
 ```
